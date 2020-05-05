@@ -84,7 +84,7 @@
 
 
 ## stores
-[お店ER図](URL "https://drive.google.com/file/d/1ybJg92BzwO6jnNozu2r0q-GvC6Zk8WZO/view?usp=sharing")
+[お店ER図](https://drive.google.com/file/d/1ybJg92BzwO6jnNozu2r0q-GvC6Zk8WZO/view?usp=sharing)
 |Column|Type|Options|memo|
 |------|----|-------|----|
 |admin_id|integer|null: false,unique: true|管理者_id|

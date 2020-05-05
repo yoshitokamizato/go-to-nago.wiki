@@ -19,6 +19,8 @@
 |email|string|null: false|メールアドレス
 |password|string|null: false|パスワード
 
+メールアドレスとパスワードはgemで自動生成される。
+
 ## facilities
 |Column|Type|Options|memo|
 |------|----|-------|----|

@@ -1,6 +1,6 @@
 # Database
 
-## facilitiesテーブル
+## facilities
 |Column|Type|Options|memo|
 |------|----|-------|----|
 |admin_id|integer|null: false,unique: true|管理者_id|

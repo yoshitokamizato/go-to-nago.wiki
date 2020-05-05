@@ -144,8 +144,7 @@
 
 ## coupons
 |Column|Type|Options|memo|
-|------|----|-------|
-----|
+|------|----|-------|----|
 |store_id|integer|null: false|お店_id|
 |coupon_id|integer|null: false|クーポン_id|
 |content|string|null: false|クーポン詳細|

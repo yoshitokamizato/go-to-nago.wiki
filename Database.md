@@ -8,16 +8,17 @@
 |  Column |  Type  | Options | memo |
 | ----    | ----   |-------- |----  |
 |  id     |        | 
-|  last_name     |  string    | null: false | 姓
-|  first_name|string|null:false|名
-|age|integer|null:false|年齢
-|sex|string|null:false|性別（ラジオボタン）
+|  nickename     |  string    | null: false | ニックネーム
+|birth_year|integer|null:false|誕生年
+|sex|integer|enum {male: 0, female: 1, other: 2}, default: 0|性別（ラジオボタン）
 |prefecture|integer|null:false|住んでる都道府県（プルダウン形式）
-|thumbnail|string|
+|image|string||プロフィール画像
 |role|integer|enum {general: 0, owner: 1, admin: 2}, default: 0|userの権限|
 |profile|text||プロフィール文
 |email|string|null: false|メールアドレス
 |password|string|null: false|パスワード
+|created_at|||作成日|
+|updated_at|||更新日|
 
 メールアドレスとパスワードはgemで自動生成される。
  

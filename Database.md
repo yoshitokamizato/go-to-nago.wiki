@@ -17,6 +17,7 @@
 |profile|text||プロフィール文
 |email|string|null: false|メールアドレス
 |password|string|null: false|パスワード
+|status|integer|enum {temporary: 0, active: 1, resign: 2}, defaults: 0|userのアクティブ状況|
 |created_at|||作成日|
 |updated_at|||更新日|
 

@@ -10,7 +10,7 @@
 |  id     |        | 
 |  nickename     |  string    | null: false | ニックネーム
 |birth_year|integer|null:false|誕生年
-|sex|integer|enum {male: 0, female: 1, other: 2}, default: 0|性別（ラジオボタン）
+|sex|integer|enum {male: 0, female: 1, other: 2}, default: null|性別（ラジオボタン）
 |prefecture|integer|null:false|住んでる都道府県（プルダウン形式）
 |image|string||プロフィール画像
 |role|integer|enum {general: 0, owner: 1, admin: 2}, default: 0|userの権限|

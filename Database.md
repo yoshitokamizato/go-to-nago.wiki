@@ -54,11 +54,11 @@
 |instagram|string|defaults: null|instagram|
 |twitter|string|defaults: null|twitter|
 |youtube|string|defaults: null|YouTube|
+|status|integer|enum {営業中: 0, 閉店: 1,休業中:2,オープン予定:3}, defaults: 0|状態（営業中・閉店・休業中）|
 |created_at|datetime|null: false|作成日時|
 |updated_at|datetime|null: false|更新日時|
 |created_user|string|null: false|作成者id|
 |updated_user|string|null: false|更新者id|
-|status|integer|enum {営業中: 0, 閉店: 1,休業中:2,オープン予定:3}, defaults: 0|状態（営業中・閉店・休業中）|
 
 ### Association
 -has_many :bookmarks

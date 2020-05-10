@@ -84,8 +84,7 @@ facilityのジャンルを複数持たせるためのテーブル
 |facility_id|integer|------|店舗・施設_id｜
 |image|string|null: false|お店・施設の写真|
 |created_at|datetime|null: false|作成日時|
-|updated_at|datetime|null: false|更新日時|
-|updated_user|string|null: false|編集者名|
+|created_user|string|null: false|作成者id|
 ### Association
 -belongs_to :facility, optional: true
 

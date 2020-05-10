@@ -22,8 +22,9 @@
 |updated_at|datetime|null: false|更新日|
 
 ### Association
- -has_many :bookmarks
+ -has_many :bookmarks 
  -has_many :facilities, through:bookmarks
+ -has_many :facilities
 
 メールアドレスとパスワードはgemで自動生成される。
 

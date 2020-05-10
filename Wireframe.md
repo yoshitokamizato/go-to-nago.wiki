@@ -6,3 +6,9 @@
 
 # 一覧
 ![image](https://user-images.githubusercontent.com/9865774/81500348-aa0b9d80-930c-11ea-8ced-2c7e12af3157.png)
+
+# 詳細
+![image](https://user-images.githubusercontent.com/9865774/81500403-fbb42800-930c-11ea-8090-872752cef3a7.png)
+
+# メニュー一覧
+![image](https://user-images.githubusercontent.com/9865774/81500417-0ff82500-930d-11ea-9b59-a81321c918ef.png)

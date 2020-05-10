@@ -22,9 +22,9 @@
 |updated_at|datetime|null: false|更新日|
 
 ### Association
- -has_many :bookmarks 
- -has_many :facilities, through:bookmarks
- -has_many :facilities
+*  -has_many :bookmarks 
+*  -has_many :facilities, through:bookmarks
+*  -has_many :facilities
 
 メールアドレスとパスワードはgemで自動生成される。
 
@@ -62,12 +62,12 @@
 |updated_user|string|null: false|更新者id|
 
 ### Association
--has_many :bookmarks
--has_many :users, through: :bookmarks
--belongs_to : users
--has_and_belongs_to_many :genre
--has_many :menus
--has_many :facility_images
+* -has_many :bookmarks
+* -has_many :users, through: :bookmarks
+* -belongs_to : user
+* -has_and_belongs_to_many :genre
+* -has_many :menus
+* -has_many :facility_images
 
 ## facility_genres
 |Column|Type|Options|memo|
@@ -75,8 +75,9 @@
 |facility_id|integer|-----|店舗・施設_id｜
 |genre_id|string|null: false|種類(どのような施設か)|
 ### Association
--belongs_to :facility
--belongs_to :genre
+* -belongs_to :facility
+* -belongs_to :genre
+
 facilityのジャンルを複数持たせるためのテーブル
 
 ## facility_images
@@ -84,10 +85,11 @@ facilityのジャンルを複数持たせるためのテーブル
 |------|----|-------|----|
 |facility_id|integer|------|店舗・施設_id｜
 |image|string|null: false|お店・施設の写真|
+|order|integer|null: false|並び順|
 |created_at|datetime|null: false|作成日時|
 |created_user|string|null: false|作成者id|
 ### Association
--belongs_to :facility, optional: true
+* -belongs_to :facility, optional: true
 
 
 ## menus
@@ -98,12 +100,13 @@ facilityのジャンルを複数持たせるためのテーブル
 |price|integer|null: false|料金|
 |image|string|defaults: null|メニューの写真|
 |content|text|null: false|メニューの紹介|
+|order|integer|null: false|並び順|
 |created_at|datetime|null: false|作成日時|
 |updated_at|datetime|null: false|更新日時|
 |created_user|string|null: false|作成者id|
 |updated_user|string|null: false|更新者id|
 ### Association
--belongs_to :facility, optional: true
+* -belongs_to :facility, optional: true
 
 ## genres
 |Column|Type|Options|memo|
@@ -111,7 +114,7 @@ facilityのジャンルを複数持たせるためのテーブル
 |id|integer|------|PK｜
 |name|string|null: false|種類(どんなジャンルのお店・施設か）|
 ### Association
--has_and_belongs_to_many :facilities
+* -has_and_belongs_to_many :facilities
 
 ## bookmarks
 |Column|Type|Options|memo|
@@ -121,8 +124,8 @@ facilityのジャンルを複数持たせるためのテーブル
 |created_at|datetime|null: false|作成日時|
 
 ### Association
--belongs_to :user
--belongs_to :facility
+* -belongs_to :user
+* -belongs_to :facility
 
 <!-- 後回しにする機能 -->
 <!-- ## reviews

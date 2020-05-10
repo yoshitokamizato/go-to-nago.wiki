@@ -12,3 +12,7 @@
 
 # メニュー一覧
 ![image](https://user-images.githubusercontent.com/9865774/81500417-0ff82500-930d-11ea-9b59-a81321c918ef.png)
+
+# マイページ
+![image](https://user-images.githubusercontent.com/9865774/81500462-4df54900-930d-11ea-960d-abde986534dc.png)
+

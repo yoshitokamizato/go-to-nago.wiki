@@ -21,8 +21,12 @@
 |created_at|datetime|null: false|作成日|
 |updated_at|datetime|null: false|更新日|
 
+### Association
+ -has_many :bookmarks
+ -has_many :facilities, through:bookmarks
+
 メールアドレスとパスワードはgemで自動生成される。
- 
+
 ## facilitiesテーブル
 |Column|Type|Options|memo|
 |------|----|-------|----|
@@ -57,12 +61,11 @@
 |status|integer|enum {営業中: 0, 閉店: 1,休業中:2,オープン予定:3}, defaults: 0|状態（営業中・閉店・休業中）|
 
 ### Association
--belongs_to :owner_id
--belongs_to :genre
--belongs_to :facility_list
--has_many :reviews
--has_many :menus
 -has_many :bookmarks
+-has_many :users, through: :bookmarks
+-belongs_to : users
+-has_and_belongs_to_many :genre
+-has_many :menus
 -has_many :facility_images
 
 ## facility_genres
@@ -108,7 +111,7 @@ facilityのジャンルを複数持たせるためのテーブル
 |id|integer|------|PK｜
 |name|string|null: false|種類(どんなジャンルのお店・施設か）|
 ### Association
--has_many :facility_list
+-has_and_belongs_to_many :facilities
 
 ## bookmarks
 |Column|Type|Options|memo|
@@ -120,7 +123,6 @@ facilityのジャンルを複数持たせるためのテーブル
 ### Association
 -belongs_to :user
 -belongs_to :facility
-
 
 <!-- 後回しにする機能 -->
 <!-- ## reviews

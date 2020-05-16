@@ -67,10 +67,8 @@
 |updated_user|string|null: false|更新者id|
 
 ### Association
-* -has_many :bookmarks
-* -has_many :users, through: :bookmarks
 * -belongs_to : user
-* -has_many :menus
+* -has_one :menus
 * -has_many :facility_images
 * #### bookmarks 中間テーブルの設定
 * has_many :bookmarks

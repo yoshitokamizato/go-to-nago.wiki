@@ -75,7 +75,7 @@
 |Column|Type|Options|memo|
 |------|----|-------|----|
 |facility_id|integer|-----|店舗・施設_id｜
-|genre_id|string|null: false|種類(どのような施設か)|
+|genre_id| integer|null: false|種類(どのような施設か)|
 ### Association
 * -belongs_to :facility
 * -belongs_to :genre

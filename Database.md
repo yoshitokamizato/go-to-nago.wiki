@@ -68,7 +68,7 @@
 
 ### Association
 * -belongs_to : user
-* -has_one :menus
+* -has_one :menu
 * -has_many :facility_images
 * #### bookmarks 中間テーブルの設定
 * has_many :bookmarks

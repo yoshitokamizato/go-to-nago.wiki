@@ -24,9 +24,12 @@
 |updated_at|datetime|null: false|更新日|
 
 ### Association
-*  -has_many :bookmarks 
-*  -has_many :facilities, through:bookmarks
-*  -has_many :facilities
+#### bookmarks関連のアソシエーション
+* has_many :bookmarks, dependent: :destroy
+* has_many :facilities, through:  :bookmarks
+#### 以下のコマンドでfacilitiesとusersのどちらかを編集したときにもう片方も反映させる
+* accepts_nested_attributes_for :bookmarks, allow_destroy: true
+
 
 メールアドレスとパスワードはgemで自動生成される。
 
@@ -70,9 +73,13 @@
 * -has_many :menus
 * -has_many :facility_images
 
-#### 中間テーブルの設定
+####bookmarks 中間テーブルの設定
+* has_many :bookmarks
+* has_many :users, through: :bookmarks
+
+#### genresの中間テーブルの設定
 * has_many :facility_genres, dependent: :destroy
-has_many :genres, through: :facility_genres
+* has_many :genres, through: :facility_genres
 
 ##### 以下のコマンドでfacilitiesとgenresのどちらかを編集したときにもう片方も反映させる
 * accepts_nested_attributes_for :facility_genres, allow_destroy: true
@@ -86,8 +93,8 @@ enum type:{facility: 0,gourmet:1}
 ## facility_genres
 |Column|Type|Options|memo|
 |------|----|-------|----|
-|facility_id|integer|-----|店舗・施設_id｜
-|genre_id| integer|null: false|種類(どのような施設か)|
+|facility_id|references|-----|店舗・施設_id｜
+|genre_id| references|null: false|種類(どのような施設か)|
 ### Association
 * -belongs_to :facility
 * -belongs_to :genre
@@ -134,8 +141,8 @@ facilityのジャンルを複数持たせるためのテーブル
 ## bookmarks
 |Column|Type|Options|memo|
 |------|----|-------|----|
-|user_id|integer|null: false|登録ユーザー_id|
-|facility_id|integer|------|店舗・施設_id｜
+|user_id|references|null: false|登録ユーザー_id|
+|facility_id|references|------|店舗・施設_id｜
 |created_at|datetime|null: false|作成日時|
 
 ### Association

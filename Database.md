@@ -24,10 +24,10 @@
 |updated_at|datetime|null: false|更新日|
 
 ### Association
-#### bookmarks関連のアソシエーション
+* #### bookmarks関連のアソシエーション
 * has_many :bookmarks, dependent: :destroy
 * has_many :facilities, through:  :bookmarks
-#### 以下のコマンドでfacilitiesとusersのどちらかを編集したときにもう片方も反映させる
+* #### 以下のコマンドでfacilitiesとusersのどちらかを編集したときにもう片方も反映させる
 * accepts_nested_attributes_for :bookmarks, allow_destroy: true
 
 
@@ -72,12 +72,10 @@
 * -belongs_to : user
 * -has_many :menus
 * -has_many :facility_images
-
-####bookmarks 中間テーブルの設定
+* #### bookmarks 中間テーブルの設定
 * has_many :bookmarks
 * has_many :users, through: :bookmarks
-
-#### genresの中間テーブルの設定
+* #### genresの中間テーブルの設定
 * has_many :facility_genres, dependent: :destroy
 * has_many :genres, through: :facility_genres
 

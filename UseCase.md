@@ -1,4 +1,4 @@
-# UserCase
+# UseCase
 
 ## UC記述
 https://docs.google.com/document/d/1q8lheuRHxyz3dQIlBME0J2VI46vLO85xgnSISJLCHHU/edit

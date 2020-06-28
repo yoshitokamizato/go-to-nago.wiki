@@ -1,5 +1,8 @@
 # UserCase
 
+## UC記述
+https://docs.google.com/document/d/1q8lheuRHxyz3dQIlBME0J2VI46vLO85xgnSISJLCHHU/edit
+
 ## UCお店情報
 ![名護へGO UC お店情報](https://user-images.githubusercontent.com/9865774/85947212-30934180-b984-11ea-9573-07cba8baded2.jpg)
 

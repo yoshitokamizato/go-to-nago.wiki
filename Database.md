@@ -11,7 +11,7 @@
 | ----    | ----   |-------- |----  |
 |  id     |integer||PK| 
 |  nickename     |  string    | null: false | ニックネーム
-|birth_year|integer|null:false|誕生年
+|birth_year|datetime|null:false|誕生年
 |sex|integer|enum {male: 0, female: 1, other: 2}, defaults: null|性別（ラジオボタン）
 |prefecture|integer|null:false|住んでる都道府県（プルダウン形式）
 |image|string|defaults: null|プロフィール画像
@@ -37,7 +37,7 @@
 |Column|Type|Options|memo|
 |------|----|-------|----|
 |id|integer|-----|店舗・施設_id｜
-|type|integer|enum {お店: 0, 施設: 1}, defaults: 0 ,null: false|店・施設の種類|
+|type|integer|enum {施設: 0, お店: 1}, defaults: 0 ,null: false|店・施設の種類|
 |name|string|null: false|名前|
 |postal_code|integer|null: false|郵便番号|
 |address|string|null: false|住所|

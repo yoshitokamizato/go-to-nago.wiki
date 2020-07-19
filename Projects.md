@@ -5,6 +5,8 @@
 <br>
 以下にissuesの運用について示す。<br>
 
+[名護へGOプロジェクト](https://github.com/yoshitokamizato/go-to-nago/projects/2)
+
 ## New Issues
 
 メンバーが課題を発見しissueを作成したら、New Issuesに登録する。<br>

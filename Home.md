@@ -1,6 +1,8 @@
 # Welcome to 名護へGO
 このプロジェクトは、沖縄県名護市羽地観光サイト『名護へGO』開発プロジェクトです。
 
+[羽地観光サイト.pdf](https://github.com/yoshitokamizato/go-to-nago/files/4943165/default.pdf)
+
 ## ターゲット
 沖縄の名護市に立ち寄った観光客
 

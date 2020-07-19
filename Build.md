@@ -1,7 +1,7 @@
 # 本番サーバーの更新方法
 
-sshで、本番サーバ(EC2)へ接続後、
-ディレクトリに移動してソースコードを更新する。<br />
+sshで、本番サーバ(EC2)へ接続後※、ディレクトリに移動してソースコードを更新する。<br />
+※接続に必要な情報は管理者に問い合わせお願いします。
 git pull時に求められるパスワードは、ec2のログインパスワードと同じ。
 
 ```
@@ -11,7 +11,7 @@ $ bundle install
 $ rails db:migrate RAILS_ENV=production
 ```
 
-プリコンパイルが必要な場合は更新
+cssやjsなどを更新し、プリコンパイルが必要な場合は実施
 
 ```
 $ rails assets:precompile RAILS_ENV=production

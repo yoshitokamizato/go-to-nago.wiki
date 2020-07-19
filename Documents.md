@@ -11,7 +11,7 @@
 * 画面設計
 * 機能一覧
 * サイトマップ
-[階層設計](https://docs.google.com/spreadsheets/d/1HUo9QqPINaHGeITWNzymX6vMAyYl1GnDe-Pg19iLEcI/edit#gid=1108210730)
+* [階層設計](https://docs.google.com/spreadsheets/d/1HUo9QqPINaHGeITWNzymX6vMAyYl1GnDe-Pg19iLEcI/edit#gid=1108210730)
 
 
 ## 調査資料

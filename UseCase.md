@@ -17,6 +17,12 @@ https://docs.google.com/spreadsheets/d/1iXQa8LSoeEMtwmUBr_l3QwfimL1vnyFlDKpAzPGw
 | UC007 | お気に入り店舗を登録する |
 | UC008 | お気に入り店舗を見る |
 | UC009 | お気に入り店舗を解除する |
+
+## UC 施設情報
+![名護へGO UC 施設情報](https://user-images.githubusercontent.com/9865774/85947215-31c46e80-b984-11ea-85ce-3022a9bff8b8.jpg)
+
+| UCID | UC名 |
+| ------------- | ------------- |
 | UC010 | 観光施設情報を閲覧する |
 | UC011 | 観光施設情報修正を依頼する |
 | UC012 | 観光施設情報掲載を依頼する |
@@ -26,6 +32,12 @@ https://docs.google.com/spreadsheets/d/1iXQa8LSoeEMtwmUBr_l3QwfimL1vnyFlDKpAzPGw
 | UC016 | お気に入り観光施設を登録する |
 | UC017 | お気に入り観光施設を見る |
 | UC018 | お気に入り観光施設を解除する |
+
+## UC 会員
+![名護へGO UC 会員](https://user-images.githubusercontent.com/9865774/85947214-312bd800-b984-11ea-8b52-75b8c5be39dd.jpg)
+
+| UCID | UC名 |
+| ------------- | ------------- |
 | UC019 | 会員登録 |
 | UC020 | ログイン |
 | UC021 | ログアウト |
@@ -43,9 +55,3 @@ https://docs.google.com/spreadsheets/d/1iXQa8LSoeEMtwmUBr_l3QwfimL1vnyFlDKpAzPGw
 | UC033 | パスワードの再発行をする |
 | UC034 | メールアドレスを変更する |
 | UC035 | パスワードを変更する |
-
-## UC 会員
-![名護へGO UC 会員](https://user-images.githubusercontent.com/9865774/85947214-312bd800-b984-11ea-8b52-75b8c5be39dd.jpg)
-
-## UC 施設情報
-![名護へGO UC 施設情報](https://user-images.githubusercontent.com/9865774/85947215-31c46e80-b984-11ea-85ce-3022a9bff8b8.jpg)

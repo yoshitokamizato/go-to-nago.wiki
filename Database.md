@@ -145,6 +145,25 @@ facilityのジャンルを複数持たせるためのテーブル
 * -belongs_to :user
 * -belongs_to :facility
 
+model名：Inquiry
+## inquiries
+
+|Column|Type|Options|memo|
+|------|----|-------|----|
+|id|bigint|PK|（問い合わせ番号)|
+|status|integer| enum{ new: 0, working: 1, done: 9} <br /> default:0  | 問い合わせステータス|
+|name|string||ログイン状態：User.nicknameを自動補充 <br /> 非ログイン：自由入力|
+|user_id|bigint|FK|ログイン状態：User.idを自動補充 <br /> 非ログイン：null|
+|email|string||ログイン状態：User.emailを自動補充 <br /> 非ログイン：自由入力|
+|subject|string||問い合わせ件名|
+|message|string||問い合わせ本文|
+|created_at|datetime||作成タイムスタンプ|
+|updated_at|datetime||更新タイムスタンプ|
+
+### Association
+* -belongs_to :user
+
+
 <!-- 後回しにする機能 -->
 <!-- ## reviews
 |Column|Type|Options|memo|

@@ -37,6 +37,6 @@ DBをリセットする場合は以下も実施
 $ rails db:reset RAILS_ENV=production DISABLE_DATABASE_ENVIRONMENT_CHECK=1
 $ rails db:seed RAILS_ENV=production
 $ rails c
-$ ImportCsv.import('db/csv_data/facility_data.csv') ENV=production
-$ ImportCsv.import_two('db/csv_data/menu_data.csv') ENV=production
+$ ImportCsv.import('db/csv_data/facility_data.csv')
+$ ImportCsv.import_two('db/csv_data/menu_data.csv')
 ```

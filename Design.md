@@ -1,3 +1,3 @@
 # TOP
 
-![X - 1](https://user-images.githubusercontent.com/9865774/88271853-c8314900-cd12-11ea-812a-e64f34b121be.png)
+![X - 1](https://user-images.githubusercontent.com/9865774/88272077-1ba39700-cd13-11ea-83b5-27fb7cbbe517.png)

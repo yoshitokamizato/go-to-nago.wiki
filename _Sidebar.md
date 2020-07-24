@@ -7,3 +7,4 @@
 * [Server](https://github.com/yoshitokamizato/go-to-nago/wiki/Server)
 * [UseCase](https://github.com/yoshitokamizato/go-to-nago/wiki/UseCase)
 * [Wireframe](https://github.com/yoshitokamizato/go-to-nago/wiki/Wireframe)
+* [knowledge](https://github.com/yoshitokamizato/go-to-nago/wiki/knowledge)

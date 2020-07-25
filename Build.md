@@ -56,7 +56,7 @@ $ ImportCsv.import_two('db/csv_data/menu_data.csv')
 
 # QAリスト
 
-Q：EC2ログイン時に「yum update」を求められるけど実行して良い？<br />
+Q：EC2ログイン時に「yum update」を求められるけど、実行して良い？<br />
 A：ダメ。サーバー全体に影響を与えるのでより注意深くアップデートの作業をする必要あり。<br />
 
 Q：rails c入力時に「yarn install --check-files」を求められるけど、実行して良い？<br />

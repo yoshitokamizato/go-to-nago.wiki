@@ -56,14 +56,14 @@ $ ImportCsv.import_two('db/csv_data/menu_data.csv')
 
 # QAリスト
 
-Q：EC2ログイン時に「yum update」を求められるけど実行して良い？
-A:ダメ。サーバー全体に影響を与えるのでより注意深くアップデートの作業をする必要あり。
+Q：EC2ログイン時に「yum update」を求められるけど実行して良い？<br />
+A:ダメ。サーバー全体に影響を与えるのでより注意深くアップデートの作業をする必要あり。<br />
 
-Q：rails c入力時に「yarn install --check-files」を求められるけど、実行して良い？
-A:OK。yarn installはlocalのみの影響なのでサーバー全体に影響を与えるものではない。
+Q：rails c入力時に「yarn install --check-files」を求められるけど、実行して良い？<br />
+A:OK。yarn installはlocalのみの影響なのでサーバー全体に影響を与えるものではない。<br />
 
-[補足事項]
-現在の名護へGOの環境ではdevelop → production という順番で更新をしているが、
-本来の運用であれば develop → staging → production というproduction のコピーのサイトが存在する。
-このstagingでアップデートの確認をおこない、動作検証してからproductionをアップデートする（もしくはstagingとproductionを入れ替える）ことで
-本番環境がダウンすることを防ぐことが可能。
+[補足事項]<br />
+現在の名護へGOの環境ではdevelop → production という順番で更新をしているが、<br />
+本来の運用であれば develop → staging → production というproduction のコピーのサイトが存在する。<br />
+このstagingでアップデートの確認をおこない、動作検証してからproductionをアップデートする（もしくはstagingとproductionを入れ替える）ことで<br />
+本番環境がダウンすることを防ぐことが可能。<br />

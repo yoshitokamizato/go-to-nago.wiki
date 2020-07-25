@@ -60,7 +60,9 @@ Q：EC2ログイン時に「yum update」を求められるけど、実行して
 A：ダメ。サーバー全体に影響を与えるのでより注意深くアップデートの作業をする必要あり。<br />
 
 Q：rails c入力時に「yarn install --check-files」を求められるけど、実行して良い？<br />
-A：OK。yarn installはlocalのみの影響なのでサーバー全体に影響を与えるものではない。<br />
+A：OK。--check-filesオプションが付くと、インストールではなく、ファイルチェックなので大丈夫です。<br />
+[https://classic.yarnpkg.com/ja/docs/cli/install/](https://classic.yarnpkg.com/ja/docs/cli/install/)
+また、yarn installはlocalのみの影響なのでサーバー全体に影響を与えるものではない。<br />
 
 [補足事項]<br />
 現在の名護へGOの環境ではdevelop → production という順番で更新をしているが、<br />

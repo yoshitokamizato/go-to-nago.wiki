@@ -5,7 +5,7 @@
 
 # 本番サーバーの更新方法
 
-sshで、本番サーバ(EC2)へ接続後※、ディレクトリに移動してソースコードを更新する。(※必須)<br />
+sshで、本番サーバ(EC2)へ接続後※、ディレクトリに移動してソースコードを更新する。(**※必須**)<br />
 ※接続に必要な情報は管理者に問い合わせお願いします。<br />
 git pull時に求められるパスワードは、ec2のログインパスワードと同じ。
 
@@ -23,7 +23,7 @@ $ rails assets:precompile RAILS_ENV=production
 ```
 
 unicornを再起動する。
-unicornはプロセスをkill してから立ち上げなおす。(※必須)
+unicornはプロセスをkill してから立ち上げなおす。(**※必須**)
 
 ```
 $ ps -ef | grep unicorn | grep -v grep

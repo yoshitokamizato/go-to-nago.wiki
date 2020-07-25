@@ -61,7 +61,7 @@ A：ダメ。サーバー全体に影響を与えるのでより注意深くア�
 
 Q：rails c入力時に「yarn install --check-files」を求められるけど、実行して良い？<br />
 A：OK。--check-filesオプションが付くと、インストールではなく、ファイルチェックなので大丈夫です。<br />
-[https://classic.yarnpkg.com/ja/docs/cli/install/](https://classic.yarnpkg.com/ja/docs/cli/install/)
+[https://classic.yarnpkg.com/ja/docs/cli/install/](https://classic.yarnpkg.com/ja/docs/cli/install/)<br />
 また、yarn installはlocalのみの影響なのでサーバー全体に影響を与えるものではない。<br />
 
 [補足事項]<br />

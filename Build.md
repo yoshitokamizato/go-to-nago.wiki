@@ -67,3 +67,5 @@ A：OK。yarn installはlocalのみの影響なのでサーバー全体に影響
 本来の運用であれば develop → staging → production というproduction のコピーのサイトが存在する。<br />
 このstagingでアップデートの確認をおこない、動作検証してからproductionをアップデートする（もしくはstagingとproductionを入れ替える）ことで<br />
 本番環境がダウンすることを防ぐことが可能。<br />
+
+参照：[yarn install](https://classic.yarnpkg.com/ja/docs/cli/install/)

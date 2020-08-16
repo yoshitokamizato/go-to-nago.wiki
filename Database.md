@@ -20,7 +20,7 @@
 |password|string|null: false|パスワード
 |role|integer|enum {general: 0, owner: 1, admin: 2}, default: 0|userの権限|
 |status|integer|enum {temporary: 0, active: 1, resign: 2}, defaults: 0|userのアクティブ状況|
-|mailmagazine|boolean|メール配信を希望する: true, メール配信を希望しない: false, default: false|メール配信|
+|mailmagazine|boolean|メール配信を希望する: true, メール配信を希望しない: false, default: false|メール配信(チェックボックス)|
 |created_at|datetime|null: false|作成日|
 |updated_at|datetime|null: false|更新日|
 

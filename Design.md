@@ -17,6 +17,14 @@
 - カラーコードの変数定義として、基本色(`$main-color`)、グレー(`$gray-color`)、赤(`$red-color`)を設定。
 - 共通スタイルとして、ボタン、アンダーライン、アイコンカラーのクラスを作成
 
-# TOP
+## TOP
 
 ![X - 1](https://user-images.githubusercontent.com/9865774/88272573-e21f5b80-cd13-11ea-8762-4c672ea0c224.png)
+
+## 施設詳細
+
+![X - 2](https://user-images.githubusercontent.com/9865774/90976628-8a297e00-e579-11ea-8d7a-62a2ca332523.png)
+
+## マイページ
+
+![X - 3](https://user-images.githubusercontent.com/9865774/90976633-8dbd0500-e579-11ea-89a5-9a125bd68fa9.png)

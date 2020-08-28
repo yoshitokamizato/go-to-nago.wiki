@@ -166,7 +166,8 @@ model名：Inquiry
 
 
 ### Association
-* -belongs_to :user
+* -belongs_to :user     ,optional: true
+* -belongs_to :facility ,optional: true
 
 
 <!-- 後回しにする機能 -->

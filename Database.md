@@ -153,7 +153,7 @@ facilityのジャンルを複数持たせるためのテーブル
 |Column|Type|Options|memo|
 |------|----|-------|----|
 |user_id|references|null: false|登録ユーザー_id|
-|facility_id|references|------|店舗・施設_id｜
+|facility_id|references|------|店舗・施設_id|
 |created_at|datetime|null: false|作成日時|
 |updated_at|datetime|null: false|更新日時|
 
@@ -184,6 +184,16 @@ model名：Inquiry
 * -belongs_to :user     ,optional: true
 * -belongs_to :facility ,optional: true
 
+## admin_users
+|Column|Type|Options|memo|
+|------|----|-------|----|
+|email|string|null: false|メールアドレス
+|encrypted_password|string|null: false|暗号化されたパスワード|
+|reset_password_token|string|-----|パスワードリセット時のトークン|
+|reset_password_sent_at|datetime|-----|パスワードリセットメール送信日時|
+|remember_created_at|datetime|-----|sign_inページでログイン状態を維持する(Remember me)にチェックを入れてログインした日時|
+|created_at|datetime|null: false|作成日時|
+|updated_at|datetime|null: false|更新日時|
 
 <!-- 後回しにする機能 -->
 <!-- ## reviews

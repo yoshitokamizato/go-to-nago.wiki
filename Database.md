@@ -9,10 +9,10 @@
 
 |  Column |  Type  | Options | memo |
 | ----    | ----   |-------- |----  |
-|  id     |integer||PK| 
+|  id     |integer||主キー| 
 |  nickename     |  string    | null: false | ニックネーム
 |birth_year|datetime|null:false|誕生年
-|sex|integer|enum {male: 0, female: 1, other: 2}, defaults: null|性別（ラジオボタン）
+|sex|integer|enum {male: 0, female: 1, other: 2}, defaults: null|性別（プルダウン形式）
 |prefecture|integer|null:false|住んでる都道府県（プルダウン形式）
 |image|string|defaults: null|プロフィール画像
 |profile|text|defaults: null|プロフィール文
@@ -23,6 +23,16 @@
 |mailmagazine|boolean|メール配信を希望する: true, メール配信を希望しない: false, default: false|メール配信(チェックボックス)|
 |created_at|datetime|null: false|作成日|
 |updated_at|datetime|null: false|更新日|
+|encrypted_password|string|null: false|暗号化されたパスワード|
+|reset_password_token|string|null: false|パスワードリセット時のトークン|
+|reset_password_sent_at|datetime|--------|パスワードリセットメール送信日時|
+|confirmation_token|string|--------|メールアドレス認証時のトークン|
+|confirmed_at|datetime|--------|認証日時|
+|confirmation_sent_at|datetime|--------|confirm_tokenが生成されたときのタイムスタンプ|
+|remember_created_at|datetime|--------|sign_inページでログイン状態を維持する(Remember me)にチェックを入れてログインした日時|
+|unconfirmed_email|string|--------|変更後メールアドレスを認証完了まで一時的に保持|
+|provider|string|--------|SNS認証時のプロバイダ(twitterやfacebookなど)|
+|uid|string|--------|SNS認証時の一意のID|
 
 ### Association
 * #### bookmarks関連のアソシエーション
@@ -50,10 +60,6 @@
 |budget|integer|defaults: null|予算|
 |description|text|null: false|紹介文|
 |advice|text|defaults: null|楽しむためのワンポイント・アドバイス|
-|first_open|datetime|defaults: null|後半の開始時間|
-|first_close|datetime|defaults: null|前半の終了時間|
-|last_open|datetime|defaults: null|後半の時間|
-|last_close|datetime|defaults: null|後半の終了時間|
 |holiday|string|defaults: null|定休日|
 |parking|string|null: false|駐車場|
 |home_page|string|defaults: null|HP情報|
@@ -66,6 +72,8 @@
 |updated_at|datetime|null: false|更新日時|
 |created_user|string|null: false|作成者id|
 |updated_user|string|null: false|更新者id|
+|opening_hours|string|--------|営業時間|
+
 
 ### Association
 * -belongs_to : user

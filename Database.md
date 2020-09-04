@@ -48,7 +48,7 @@
 ## facilitiesテーブル
 |Column|Type|Options|memo|
 |------|----|-------|----|
-|id|integer|-----|店舗・施設_id｜
+|id|integer|-----|店舗・施設_id|
 |type|integer|enum {施設: 0, お店: 1}, defaults: 0 ,null: false|店・施設の種類|
 |name|string|null: false|名前|
 |postal_code|integer|null: false|郵便番号|
@@ -100,7 +100,7 @@ enum type:{facility: 0,gourmet:1}
 ## facility_genres
 |Column|Type|Options|memo|
 |------|----|-------|----|
-|facility_id|references|-----|店舗・施設_id｜
+|facility_id|references|-----|店舗・施設_id|
 |genre_id| references|null: false|種類(どのような施設か)|
 |created_at|datetime|null: false|作成日時|
 |updated_at|datetime|null: false|更新日時|
@@ -113,7 +113,7 @@ facilityのジャンルを複数持たせるためのテーブル
 ## facility_images
 |Column|Type|Options|memo|
 |------|----|-------|----|
-|facility_id|integer|------|店舗・施設_id｜
+|facility_id|integer|------|店舗・施設_id|
 |image|string|null: false|お店・施設の写真|
 |order|integer|null: false|並び順|
 |created_at|datetime|null: false|作成日時|
@@ -126,7 +126,7 @@ facilityのジャンルを複数持たせるためのテーブル
 ## menus
 |Column|Type|Options|memo|
 |------|----|-------|----|
-|facility_id|integer|------|店舗・施設_id｜
+|facility_id|integer|------|店舗・施設_id|
 |name|string|null: false|メニュー|
 |price|integer|null: false|料金|
 |image|string|defaults: null|メニューの写真|

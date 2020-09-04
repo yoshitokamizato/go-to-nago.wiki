@@ -74,7 +74,7 @@
 |created_user|string|null: false|作成者id|
 |updated_user|string|null: false|更新者id|
 |user_id|integer|-----|現在ログイン中のユーザーID|
-|opening_hours|string|-----|営業時間|
+|opening_hours|string|defaults: null|営業時間|
 
 
 ### Association

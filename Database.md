@@ -166,7 +166,7 @@ model名：Inquiry
 
 |Column|Type|Options|memo|
 |------|----|-------|----|
-|id|bigint|PK|（問い合わせ番号)|
+|id|bigint|主キー|（問い合わせ番号)|
 |status|integer| enum{ not_started: 0(未着手), in_progress: 1(対応中), done: 9（完了） } <br /> default:0  | 問い合わせステータス|
 |name|string||ログイン状態：User.nicknameを自動補充 <br /> 非ログイン：自由入力|
 |email|string||ログイン状態：User.emailを自動補充 <br /> 非ログイン：自由入力|
@@ -174,10 +174,10 @@ model名：Inquiry
 |message|string||問い合わせ本文|
 |created_at|datetime||作成タイムスタンプ|
 |updated_at|datetime||更新タイムスタンプ|
-|user_id|bigint|FK|ログイン状態：User.idを自動補充 <br /> 非ログイン：null|
+|user_id|bigint|外部キー|ログイン状態：User.idを自動補充 <br /> 非ログイン：null|
 |kind|integer|enum kind: {inquiry: 0（問合せ）, new_facility:1（情報掲載依頼）, edit_facility:2（情報修正依頼）}|種類|
 |admin_comment|string||管理者コメント|
-|facility_id|bigint|FK|情報修正依頼(kind:2（情報修正依頼）の場合)：Facility.idを自動補充 <br /> それ以外：null|
+|facility_id|bigint|外部キー|情報修正依頼(kind:2（情報修正依頼）の場合)：Facility.idを自動補充 <br /> それ以外：null|
 
 
 ### Association

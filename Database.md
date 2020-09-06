@@ -98,6 +98,7 @@ enum type:{facility: 0,gourmet:1}
 ## facility_genres
 |Column|Type|Options|memo|
 |------|----|-------|----|
+|id|integer|-----|主キー|
 |facility_id|references|-----|店舗・施設_id|
 |genre_id| references|null: false|種類(どのような施設か)|
 |created_at|datetime|null: false|作成日時|
@@ -111,6 +112,7 @@ facilityのジャンルを複数持たせるためのテーブル
 ## facility_images
 |Column|Type|Options|memo|
 |------|----|-------|----|
+|id|integer|-----|主キー|
 |facility_id|integer|------|店舗・施設_id|
 |image|string|null: false|お店・施設の写真|
 |order|integer|null: false|並び順|
@@ -125,6 +127,7 @@ facilityのジャンルを複数持たせるためのテーブル
 ## menus
 |Column|Type|Options|memo|
 |------|----|-------|----|
+|id|integer|-----|主キー|
 |facility_id|integer|------|店舗・施設_id|
 |name|string|null: false|メニュー|
 |price|integer|null: false|料金|
@@ -141,6 +144,7 @@ facilityのジャンルを複数持たせるためのテーブル
 ## genres
 |Column|Type|Options|memo|
 |------|----|-------|----|
+|id|integer|-----|主キー|
 |name|string|null: false|種類(どんなジャンルのお店・施設か）|
 |created_at|datetime|null: false|作成日時|
 |updated_at|datetime|null: false|更新日時|
@@ -152,6 +156,7 @@ facilityのジャンルを複数持たせるためのテーブル
 ## bookmarks
 |Column|Type|Options|memo|
 |------|----|-------|----|
+|id|integer|-----|主キー|
 |user_id|references|null: false|登録ユーザー_id|
 |facility_id|references|------|店舗・施設_id|
 |created_at|datetime|null: false|作成日時|

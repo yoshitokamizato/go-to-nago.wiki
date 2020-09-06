@@ -19,3 +19,7 @@ $ bin/rspec   #すべてのspec
 $ bin/rspec spec/models  #modelだけ
 $ bin/rspec spec/models/inquiry_spec.rb  #特定のspecだけ
 ```
+
+## リモートリポジトリpush前にやること
+push前にすべてのspecを実行させ、エラーが出ないことを確認しましょう。
+※将来的に、commit時に自動的にrspecを実行するしくみを導入したい

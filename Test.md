@@ -8,9 +8,10 @@
 
 ```
 $ rails g rspec:model inquiry  #modelの場合
-$ rails g rspec:controller inquiry  #controllerの場合
+$ rails g rspec:controller inquiry  #controllerの場合（※）
 
 ```
+※controllerのspecは、controllerではなく、requestsのspecが生成されます(controller specは非推奨になっており、廃止される予定）
 
 ## テストコードの実行方法
 

@@ -24,7 +24,11 @@ $ bin/rspec
 ```
 
 - modelだけ
+```
 $ bin/rspec spec/models
+```
 
 - 特定のspecだけ
+```
 $ bin/rspec spec/models/inquiry_spec.rb
+```

@@ -21,8 +21,6 @@
 |role|integer|enum {general: 0, owner: 1, admin: 2}, default: 0|userの権限|
 |status|integer|enum {temporary: 0, active: 1, resign: 2}, defaults: 0|userのアクティブ状況|
 |mailmagazine|boolean|メール配信を希望する: true, メール配信を希望しない: false, default: false|メール配信(チェックボックス)|
-|created_at|datetime|null: false|作成日時|
-|updated_at|datetime|null: false|更新日時|
 |encrypted_password|string|null: false|暗号化されたパスワード|
 |reset_password_token|string|null: false|パスワードリセット時のトークン|
 |reset_password_sent_at|datetime|-----|パスワードリセットメール送信日時|
@@ -33,7 +31,8 @@
 |unconfirmed_email|string|-----|変更後メールアドレスを認証完了まで一時的に保持|
 |provider|string|-----|SNS認証時のプロバイダ(twitterやfacebookなど)|
 |uid|string|-----|SNS認証時の一意のID|
-
+|created_at|datetime|null: false|作成日時|
+|updated_at|datetime|null: false|更新日時|
 
 ### Association
 * #### bookmarks関連のアソシエーション
@@ -69,13 +68,12 @@
 |twitter|string|defaults: null|twitter|
 |youtube|string|defaults: null|YouTube|
 |status|integer|enum {営業中: 0, 閉店: 1,休業中:2,オープン予定:3}, defaults: 0|状態（営業中・閉店・休業中）|
-|created_at|datetime|null: false|作成日時|
-|updated_at|datetime|null: false|更新日時|
 |created_user|string|null: false|作成者id|
 |updated_user|string|null: false|更新者id|
 |user_id|integer|-----|現在ログイン中のユーザーID|
 |opening_hours|string|defaults: null|営業時間|
-
+|created_at|datetime|null: false|作成日時|
+|updated_at|datetime|null: false|更新日時|
 
 ### Association
 * -belongs_to : user
@@ -116,9 +114,10 @@ facilityのジャンルを複数持たせるためのテーブル
 |facility_id|integer|------|店舗・施設_id|
 |image|string|null: false|お店・施設の写真|
 |order|integer|null: false|並び順|
-|created_at|datetime|null: false|作成日時|
 |created_user|string|null: false|作成者id|
+|created_at|datetime|null: false|作成日時|
 |updated_at|datetime|null: false|更新日時|
+
 ### Association
 * -belongs_to :facility, optional: true
 
@@ -131,10 +130,11 @@ facilityのジャンルを複数持たせるためのテーブル
 |price|integer|null: false|料金|
 |image|string|defaults: null|メニューの写真|
 |content|text|null: false|メニューの紹介|
-|created_at|datetime|null: false|作成日時|
-|updated_at|datetime|null: false|更新日時|
 |created_user|string|null: false|作成者id|
 |updated_user|string|null: false|更新者id|
+|created_at|datetime|null: false|作成日時|
+|updated_at|datetime|null: false|更新日時|
+
 ### Association
 * -belongs_to :facility, optional: true
 
@@ -172,28 +172,16 @@ model名：Inquiry
 |email|string||ログイン状態：User.emailを自動補充 <br /> 非ログイン：自由入力|
 |subject|string||問い合わせ件名|
 |message|string||問い合わせ本文|
-|created_at|datetime||作成タイムスタンプ|
-|updated_at|datetime||更新タイムスタンプ|
 |user_id|bigint|外部キー|ログイン状態：User.idを自動補充 <br /> 非ログイン：null|
 |kind|integer|enum kind: {inquiry: 0（問合せ）, new_facility:1（情報掲載依頼）, edit_facility:2（情報修正依頼）}|種類|
 |admin_comment|string||管理者コメント|
 |facility_id|bigint|外部キー|情報修正依頼(kind:2（情報修正依頼）の場合)：Facility.idを自動補充 <br /> それ以外：null|
-
+|created_at|datetime|null: false|作成日時|
+|updated_at|datetime|null: false|更新日時|
 
 ### Association
 * -belongs_to :user     ,optional: true
 * -belongs_to :facility ,optional: true
-
-## admin_users
-|Column|Type|Options|memo|
-|------|----|-------|----|
-|email|string|null: false|メールアドレス
-|encrypted_password|string|null: false|暗号化されたパスワード|
-|reset_password_token|string|-----|パスワードリセット時のトークン|
-|reset_password_sent_at|datetime|-----|パスワードリセットメール送信日時|
-|remember_created_at|datetime|-----|sign_inページでログイン状態を維持する(Remember me)にチェックを入れてログインした日時|
-|created_at|datetime|null: false|作成日時|
-|updated_at|datetime|null: false|更新日時|
 
 <!-- 後回しにする機能 -->
 <!-- ## reviews

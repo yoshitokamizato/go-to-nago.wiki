@@ -10,7 +10,7 @@
 |  Column |  Type  | Options | memo |
 | ----    | ----   |-------- |----  |
 |  id     |integer||主キー| 
-|  nickename     |  string    | null: false | ニックネーム
+|  nickname     |  string    | null: false | ニックネーム
 |birth_year|int|null:false|誕生年(プルダウン形式)
 |sex|integer|enum {male: 0, female: 1, other: 2}, defaults: null|性別（プルダウン形式）
 |prefecture|integer|null:false|住んでる都道府県（プルダウン形式）

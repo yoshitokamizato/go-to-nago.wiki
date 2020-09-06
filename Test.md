@@ -6,29 +6,16 @@
 以下のコマンドを実行して、対象のモデル・コントローラのテストコードを作成します。
 ※なお、rspecをインストールしたタイミングで、今後model, controller作成時には自動的にspecファイルが生成されます。
 
-- modelの場合
 ```
-$ rails g rspec:model inquiry
-```
+$ rails g rspec:model inquiry  #modelの場合
+$ rails g rspec:controller inquiry  #controllerの場合
 
-- controllerの場合
-```
-$ rails g rspec:controller inquiry
 ```
 
 ## テストコードの実行方法
 
-- すべてのspec
 ```
-$ bin/rspec
-```
-
-- modelだけ
-```
-$ bin/rspec spec/models
-```
-
-- 特定のspecだけ
-```
-$ bin/rspec spec/models/inquiry_spec.rb
+$ bin/rspec   #すべてのspec
+$ bin/rspec spec/models  #modelだけ
+$ bin/rspec spec/models/inquiry_spec.rb  #特定のspecだけ
 ```

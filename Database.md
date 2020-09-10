@@ -1,8 +1,8 @@
 # Database
 
 ## ER図
-![](https://imgur.com/s1CI2Ni)
-[Imgur](https://imgur.com/s1CI2Ni)
+![Imgur](https://imgur.com/s1CI2Ni)
+
 ## Users
 
 |  Column |  Type  | Options | memo |

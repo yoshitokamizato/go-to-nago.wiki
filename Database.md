@@ -1,9 +1,7 @@
 # Database
 
 ## ER図
-[ER図 ](https://cacoo.com/diagrams/TObeI6FEwdMRTfUf/21732)
-
-![image](https://user-images.githubusercontent.com/9865774/81496781-209ca100-92f5-11ea-8fb4-855928a4eb51.png)
+![image](https://drive.google.com/file/d/1fXWxASkhFOc3Y52RUnoKgfHwZ2iuJLWv/view?usp=sharing)
 
 ## Users
 

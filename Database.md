@@ -1,7 +1,7 @@
 # Database
 
 ## ER図
-![image](https://drive.google.com/file/d/1fXWxASkhFOc3Y52RUnoKgfHwZ2iuJLWv/view?usp=sharing)
+![image](https://imgur.com/s1CI2Ni)
 
 ## Users
 

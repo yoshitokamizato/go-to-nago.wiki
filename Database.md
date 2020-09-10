@@ -1,7 +1,7 @@
 # Database
 
 ## ER図
-![image](https://imgur.com/s1CI2Ni)
+![Imgur](https://imgur.com/s1CI2Ni)
 
 ## Users
 

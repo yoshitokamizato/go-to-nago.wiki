@@ -68,6 +68,7 @@
 |status|integer|enum {営業中: 0, 閉店: 1,休業中:2,オープン予定:3}, defaults: 0|状態（営業中・閉店・休業中）|
 |created_user|string|null: false|作成者id|
 |updated_user|string|null: false|更新者id|
+|user_id|integer|-----|現在ログインしているユーザーID|
 |opening_hours|string|defaults: null|営業時間|
 |created_at|datetime|null: false|作成日時|
 |updated_at|datetime|null: false|更新日時|

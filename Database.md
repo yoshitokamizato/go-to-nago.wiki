@@ -1,7 +1,7 @@
 # Database
 
 ## ER図
-![](https://user-images.githubusercontent.com/61322479/92870983-6605e200-f43f-11ea-8fad-cb6bd0b66763.png)
+![](https://user-images.githubusercontent.com/61322479/92919612-c01c9c80-f46b-11ea-8fdb-5297d3ed599f.png)
 
 ## Users
 

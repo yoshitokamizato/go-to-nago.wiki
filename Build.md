@@ -16,13 +16,21 @@ $ bundle install
 $ rails db:migrate RAILS_ENV=production
 ```
 
+## assetのプリコンパイル
 cssやjsなどを更新し、プリコンパイルが必要な場合は実施
 
 ```
 $ rails assets:precompile RAILS_ENV=production
 ```
 
-unicornを再起動する。
+##  環境変数設定（`.env`）ファイルの更新
+本番環境の環境変数を追加、変更する場合は実施
+
+```
+$ vi .env    # 別にviコマンドでなくても良い。 
+```
+
+## unicornの再起動
 unicornはプロセスをkill してから立ち上げなおす。(**※必須**)
 
 ```
@@ -37,19 +45,21 @@ conf.rb -D -E production
 $ kill <対象のid>(※上記「5366」が該当)
 $ bundle exec unicorn_rails -c /var/www/nago/config/unicorn.conf.rb -D -E production
 ```
-サーバー再起動が必要な場合( /etc/nginx/* の設定変更時)はnginxも再起動
 
+## nginxの再起動
+サーバー再起動が必要な場合( /etc/nginx/* の設定変更時)に実施
 
 ```
 $ sudo service nginx restart
 ```
 
-DBをリセットする場合は以下も実施
+## DBのリセット
+DBをリセットが必要な場合のみ
 
 ```
 $ rails db:reset RAILS_ENV=production DISABLE_DATABASE_ENVIRONMENT_CHECK=1
 $ rails db:seed RAILS_ENV=production
-$ rails c
+$ rails c -e production  
 $ ImportCsv.import('db/csv_data/facility_data.csv')
 $ ImportCsv.import_two('db/csv_data/menu_data.csv')
 ```

@@ -74,7 +74,7 @@
 |updated_at|datetime|null: false|更新日時|
 
 ### Association
-* -belongs_to : user
+* -belongs_to : user, foreign_key : owner_id
 * -has_many :menu
 * -has_many :facility_images
 * #### bookmarks 中間テーブルの設定
@@ -131,6 +131,7 @@ facilityのジャンルを複数持たせるためのテーブル
 |price|integer|null: false|料金|
 |image|string|defaults: null|メニューの写真|
 |content|text|null: false|メニューの紹介|
+|order|integer|null: false|並び順|
 |created_user|string|null: false|作成者id|
 |updated_user|string|null: false|更新者id|
 |created_at|datetime|null: false|作成日時|

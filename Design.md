@@ -13,8 +13,9 @@
 ※素材は`assets/images`配下に格納済み
 
 ## CSS
-`application.scss`に、以下の設定を行っています。
+共通スタイルとして`common.scss`に、以下の設定を行っています。
 - カラーコードの変数定義として、基本色(`$main-color`)、グレー(`$gray-color`)、赤(`$red-color`)を設定。
+- 各ページの見出しは`list-title`,`underline-blue`クラスを適用したタグ配下に、`h1`タグを設定
 - 共通スタイルとして、ボタン、アンダーライン、アイコンカラーのクラスを作成
 
 ## TOP

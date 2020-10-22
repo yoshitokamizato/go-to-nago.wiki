@@ -60,7 +60,8 @@ DBをリセットが必要な場合のみ
 $ rails db:reset RAILS_ENV=production DISABLE_DATABASE_ENVIRONMENT_CHECK=1
 $ rails db:seed RAILS_ENV=production
 $ rails c -e production  
-$ ImportCsv.import('db/csv_data/facility_data.csv')
+$ ImportCsv.import('db/csv_data/facility_data.csv') #通常データ(10件）    ※どちらかのみ実行
+$ ImportCsv.import('db/csv_data/facility_data_test.csv')  #大量データ（改ページ確認用） ※どちらかのみ実行
 $ ImportCsv.import_two('db/csv_data/menu_data.csv')
 ```
 

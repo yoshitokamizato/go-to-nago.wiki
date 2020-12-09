@@ -63,6 +63,7 @@ $ rails c -e production
 $ ImportCsv.import('db/csv_data/facility_data.csv') #通常データ(10件）    ※どちらかのみ実行
 $ ImportCsv.import('db/csv_data/facility_data_test.csv')  #大量データ（改ページ確認用） ※どちらかのみ実行
 $ ImportCsv.import_two('db/csv_data/menu_data.csv')
+$ AdminUser.create!(email: "admin@example.com", password: "password", password_confirmation: "password") #管理者権限のユーザーを入れたい場合
 ```
 
 # QAリスト
